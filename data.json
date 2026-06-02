@@ -1,7 +1,38 @@
 {
-  "exportedAt": "2026-06-02T06:04:30.978Z",
+  "exportedAt": "2026-06-02T18:00:00.015Z",
   "plans": {
-    "active": [],
+    "active": [
+      {
+        "id": 1,
+        "level": "month",
+        "title": "解锁引体向上",
+        "description": null,
+        "category": "health",
+        "importance": "high",
+        "urgency": "medium",
+        "status": "todo",
+        "progress": 0,
+        "due_date": null,
+        "start_week": null,
+        "created_at": "2026-06-02 07:32:12",
+        "updated_at": "2026-06-02 07:32:12"
+      },
+      {
+        "id": 2,
+        "level": "week",
+        "title": "澳式引体+弹力带辅助引体，每天3组",
+        "description": "练习澳式引体（斜身引体）和弹力带辅助引体，每组做到力竭，每天3组，感受背部发力",
+        "category": "health",
+        "importance": "medium",
+        "urgency": "high",
+        "status": "todo",
+        "progress": 0,
+        "due_date": null,
+        "start_week": "2026-06-01",
+        "created_at": "2026-06-02 07:32:12",
+        "updated_at": "2026-06-02 07:32:12"
+      }
+    ],
     "completed": []
   },
   "finance": {
