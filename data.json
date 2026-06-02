@@ -1,0 +1,26 @@
+{
+  "exportedAt": "2026-06-02T06:00:56.697Z",
+  "plans": {
+    "active": [],
+    "completed": []
+  },
+  "finance": {
+    "monthlyRecords": [],
+    "monthlySummary": {
+      "totalExpense": 0,
+      "totalIncome": 0,
+      "balance": 0,
+      "categoryBreakdown": []
+    },
+    "weeklyRecords": [],
+    "weeklySummary": {
+      "totalExpense": 0,
+      "totalIncome": 0,
+      "balance": 0,
+      "categoryBreakdown": []
+    }
+  },
+  "emotions": [],
+  "health": [],
+  "reviews": []
+}

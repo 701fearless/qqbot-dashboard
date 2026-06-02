@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QQbot 个人看板</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>QQbot 个人看板</h1>
+    <p id="export-time" class="subtitle"></p>
+  </header>
+
+  <main>
+    <!-- 总览 -->
+    <section class="overview">
+      <div class="card stat-card">
+        <div class="stat-label">活跃计划</div>
+        <div class="stat-value" id="active-plans-count">-</div>
+      </div>
+      <div class="card stat-card">
+        <div class="stat-label">已完成</div>
+        <div class="stat-value" id="completed-plans-count">-</div>
+      </div>
+      <div class="card stat-card">
+        <div class="stat-label">本月支出</div>
+        <div class="stat-value" id="monthly-expense">-</div>
+      </div>
+      <div class="card stat-card">
+        <div class="stat-label">压力指数</div>
+        <div class="stat-value" id="stress-level">-</div>
+      </div>
+    </section>
+
+    <!-- 计划管理 -->
+    <section class="card">
+      <h2>📋 计划管理</h2>
+      <div class="tabs">
+        <button class="tab active" data-level="all">全部</button>
+        <button class="tab" data-level="long">长期</button>
+        <button class="tab" data-level="short">短期</button>
+        <button class="tab" data-level="month">月度</button>
+        <button class="tab" data-level="week">每周</button>
+      </div>
+      <div id="plans-list" class="plans-list"></div>
+    </section>
+
+    <!-- 记账 -->
+    <section class="card">
+      <h2>💰 记账</h2>
+      <div class="finance-overview">
+        <div class="finance-stat">
+          <span class="label">本月支出</span>
+          <span class="value expense" id="fin-expense">¥0</span>
+        </div>
+        <div class="finance-stat">
+          <span class="label">本月收入</span>
+          <span class="value income" id="fin-income">¥0</span>
+        </div>
+        <div class="finance-stat">
+          <span class="label">结余</span>
+          <span class="value" id="fin-balance">¥0</span>
+        </div>
+      </div>
+      <div class="chart-row">
+        <div class="chart-container">
+          <h3>分类占比</h3>
+          <div id="category-chart" class="bar-chart"></div>
+        </div>
+        <div class="chart-container">
+          <h3>近7天支出</h3>
+          <canvas id="daily-chart" width="400" height="200"></canvas>
+        </div>
+      </div>
+      <div id="finance-table-container">
+        <h3>最近流水</h3>
+        <table id="finance-table">
+          <thead><tr><th>日期</th><th>类型</th><th>分类</th><th>描述</th><th>金额</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 情绪 & 健康 -->
+    <section class="card">
+      <h2>🩺 情绪 & 健康</h2>
+      <div class="chart-row">
+        <div class="chart-container">
+          <h3>压力等级趋势</h3>
+          <canvas id="stress-chart" width="400" height="200"></canvas>
+        </div>
+        <div class="chart-container">
+          <h3>情绪分布</h3>
+          <div id="mood-distribution" class="bar-chart"></div>
+        </div>
+      </div>
+      <div class="chart-row">
+        <div class="chart-container">
+          <h3>睡眠记录</h3>
+          <canvas id="sleep-chart" width="400" height="200"></canvas>
+        </div>
+        <div class="chart-container">
+          <h3>运动记录</h3>
+          <div id="exercise-list" class="mini-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 复盘 -->
+    <section class="card">
+      <h2>📝 最近复盘</h2>
+      <div id="reviews-list" class="reviews-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>QQbot Personal Dashboard &middot; Data updated from SQLite</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
